@@ -17,10 +17,4 @@ Press D to continue and enter a four-digit year. The program uses conio.h and Wi
 
 ## Original submission
 
-Windows testing is pending. The validation accepts 1910–2090, but the error message incorrectly lists 1090 as the lower bound.
-
-## Manual checks
-
-- [ ] Verify that 1910 and 2090 are accepted, and 1909 and 2091 are rejected.
-- [ ] Compare February 2000 (29 days) with February 2025 (28 days).
-- [ ] Verify that January 1, 2026 falls on Thursday.
+Windows testing is pending. The validation accepts 1910–2090, but the error message incorrectly lists 1090 as the lower bound
